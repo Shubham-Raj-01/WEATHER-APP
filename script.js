@@ -6,6 +6,7 @@ async function getData(loc) {
     let fdata = await data.json();
 
     console.log(fdata);
+    console.log("Hi");
 
     if (fdata.cod == 200) {
         document.querySelector(".wloc").innerHTML = (`<p>${fdata.name}</p>`);
