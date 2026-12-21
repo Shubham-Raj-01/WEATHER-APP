@@ -227,6 +227,19 @@
     display: none;
 }
 
+.contAlert {
+    position: fixed;
+    top: 0px;
+    height: 100vh;
+    width: 100vw;
+    background-color: black;
+    z-index: 5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    display: none;
+}
+
 .alert {
     padding: 10px;
     height: 90px;
