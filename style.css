@@ -3,11 +3,11 @@
     padding: 0;
 }
 
-/* div{
+div{
     border: 2px solid red;
-} */
+}
 
-/* body {
+body {
     height: 100vh;
     width: 100vw;
     background-image: url(pexels-marek-piwnicki-6058335.jpg);
@@ -15,7 +15,7 @@
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
-} */
+}
 
 .preload {
     background: #000 no-repeat center center;
